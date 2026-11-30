@@ -1,0 +1,15 @@
+2026-04-01, tomatoes, 12
+2026-04-02, carrots, 8
+2026-04-03, tomatoes, 15
+2026-04-04, lettuce, 10
+2026-04-05, carrots, 11
+2026-04-06, peppers, 6
+2026-04-07, tomatoes, 9
+2026-04-08, lettuce, 14
+2026-04-09, peppers, 7
+2026-04-10, carrots, 13
+2026-04-11, tomatoes, 18
+2026-04-12, lettuce, 12
+2026-04-13, peppers, 5
+2026-04-14, carrots, 9
+2026-04-15, tomatoes, 11
